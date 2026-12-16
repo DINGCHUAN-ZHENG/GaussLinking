@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite the software and specify the Git revision and Lean declaration used."
+type: software
+title: "GaussLinking — The integer linking number as the degree of the Gauss map"
+authors:
+  - family-names: Zheng
+    given-names: Dingchuan
+license: Apache-2.0
